@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F7F4EE;
+    color: #171717;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F7F4EE;
+    color: #171717;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Outfit', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .bg-pastel-aura {
+    background-color: #F7F4EE;
+    background-image:
+      radial-gradient(circle at 15% 88%, rgba(245, 220, 232, 0.72) 0%, transparent 42%),
+      radial-gradient(circle at 52% 94%, rgba(245, 239, 217, 0.78) 0%, transparent 44%),
+      radial-gradient(circle at 86% 82%, rgba(245, 228, 211, 0.78) 0%, transparent 44%);
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white shadow-soft transition-all duration-150 hover:bg-[#2c2c2c] focus:outline-none focus:ring-2 focus:ring-electric/30 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-electric px-5 py-2.5 text-sm font-medium text-white shadow-soft transition-all duration-150 hover:bg-[#1e46d6] focus:outline-none focus:ring-2 focus:ring-electric/35 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-mutedBg px-5 py-2.5 text-sm font-medium text-ink transition-all duration-150 hover:bg-[#dfdfd9] focus:outline-none focus:ring-2 focus:ring-electric/20 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-border bg-white px-5 py-2.5 text-sm font-medium text-ink transition-all duration-150 hover:border-ink/25 hover:bg-ivory focus:outline-none focus:ring-2 focus:ring-electric/20 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-errorBg px-5 py-2.5 text-sm font-medium text-[#9e2a23] transition-all duration-150 hover:bg-[#f7d0cd] focus:outline-none focus:ring-2 focus:ring-red-400/30 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .card-surface {
+    @apply rounded-3xl border border-border bg-white shadow-soft;
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border border-border bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted/75 transition-colors focus:border-electric focus:outline-none focus:ring-2 focus:ring-electric/20;
+  }
+
+  .input-pill {
+    @apply w-full rounded-full border border-border bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted/75 transition-colors focus:border-electric focus:outline-none focus:ring-2 focus:ring-electric/20;
+  }
+
+  .leaflet-container {
+    font-family: 'Inter', system-ui, sans-serif;
+    z-index: 0;
+  }
+}
